@@ -1,0 +1,16 @@
+{
+  "master_volume": 0.08,
+  "music_enabled": false,
+  "music_volume": 0.44,
+  "sfx_enabled": true,
+  "sfx_volume": 0.96,
+  "fullscreen": false,
+  "resolution": [
+    1000,
+    650
+  ],
+  "text_size": "Large",
+  "dialogue_speed": 0.7,
+  "ai_hints_enabled": true,
+  "language": "English"
+}
